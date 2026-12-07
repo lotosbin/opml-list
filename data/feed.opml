@@ -1082,7 +1082,6 @@
 <outline text="Val.istar.Guo Blog" title="Val.istar.Guo Blog" type="rss" xmlUrl="https://val-istar-guo.com/api/rss/feed" htmlUrl="https://val-istar-guo.com"/>
 <outline text="码农小易的博客" title="码农小易的博客" type="rss" xmlUrl="https://timlau.me/rss.xml" htmlUrl="https://timlau.me/"/>
 <outline text="jdjwzx233-Blog" title="jdjwzx233-Blog" type="rss" xmlUrl="https://www.jdjwzx233.cn/atom.xml" htmlUrl="https://www.jdjwzx233.cn/"/>
-<outline text="编程随想的博客" title="编程随想的博客" type="rss" xmlUrl="https://feeds2.feedburner.com/programthink" htmlUrl="https://program-think.blogspot.com"/>
 <outline text="乌云盖雪" title="乌云盖雪" type="rss" xmlUrl="https://wygxmew.github.io/index.xml" htmlUrl="https://wygxmew.github.io"/>
 <outline text="邢平cn-xingpingcn" title="邢平cn-xingpingcn" type="rss" xmlUrl="https://xingpingcn.top/atom.xml" htmlUrl="https://xingpingcn.top"/>
 <outline text="骑行超过牛" title="骑行超过牛" type="rss" xmlUrl="https://www.chaoniulian.com/rss/" htmlUrl="https://www.chaoniulian.com"/>
@@ -1487,8 +1486,12 @@
 <outline text="Zoe's Blog · AI Infra 与独立开发" title="Zoe's Blog · AI Infra 与独立开发" type="rss" xmlUrl="https://zoe.im/rss.xml" htmlUrl="https://zoe.im"/>
 <outline text="未來實驗室 · Michael 的 AI 創作與未來日記" title="未來實驗室 · Michael 的 AI 創作與未來日記" type="rss" xmlUrl="https://mm7382.github.io/pec-ai-agent-training/journal-feed.xml" htmlUrl="https://mm7382.github.io/pec-ai-agent-training/journal.html"/>
 <outline text="Stometa" title="Stometa" type="rss" xmlUrl="https://stometa.dev/index.xml" htmlUrl="https://stometa.dev"/>
+<outline text="像素键盘手" title="像素键盘手" type="rss" xmlUrl="https://bug.pm/rss.xml" htmlUrl="https://bug.pm"/>
 <outline text="一个果粉" title="一个果粉" type="rss" xmlUrl="https://yggf.net/index.xml" htmlUrl="https://yggf.net/"/>
 <outline text="摄影流水账" title="摄影流水账" type="rss" xmlUrl="https://photoghenry.wordpress.com/feed/" htmlUrl="https://photoghenry.wordpress.com/"/>
 <outline text="Latent Grove · 潜野" title="Latent Grove · 潜野" type="rss" xmlUrl="https://blog.dimtide.com/rss.xml" htmlUrl="https://blog.dimtide.com/"/>
 <outline text="司云有崖" title="司云有崖" type="rss" xmlUrl="https://eduardoqian.com/rss/feed.xml" htmlUrl="https://eduardoqian.com/"/>
+<outline text="胡拉图说" title="胡拉图说" type="rss" xmlUrl="https://hulatu.com/index.xml" htmlUrl="https://hulatu.com/"/>
+<outline text="蓝色的海角" title="蓝色的海角" type="rss" xmlUrl="https://likeit.dev/rss.xml" htmlUrl="https://likeit.dev"/>
+<outline text="桌面任务手册（CChello 团队）" title="桌面任务手册（CChello 团队）" type="rss" xmlUrl="https://claudeu.com/feed.xml" htmlUrl="https://claudeu.com/"/>
 </body></opml>
