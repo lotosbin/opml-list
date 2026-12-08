@@ -1154,7 +1154,6 @@
 <outline text="Taxodium" title="Taxodium" type="rss" xmlUrl="https://taxodium.ink/rss.xml" htmlUrl="https://taxodium.ink/"/>
 <outline text="酷酷的白" title="酷酷的白" type="rss" xmlUrl="https://bducds.com/feed" htmlUrl="https://bducds.com"/>
 <outline text="Yesterday17's Blog" title="Yesterday17's Blog" type="rss" xmlUrl="https://blog.mmf.moe/rss.xml" htmlUrl="https://blog.mmf.moe/"/>
-<outline text="WSH" title="WSH" type="rss" xmlUrl="https://www.wsh233.cn/feed.xml" htmlUrl="https://wsh233.cn"/>
 <outline text="Heggria" title="Heggria" type="rss" xmlUrl="https://heggria.site/feed.xml" htmlUrl="https://heggria.site/"/>
 <outline text="Sehnsucht" title="Sehnsucht" type="rss" xmlUrl="https://blog.sehnsucht.top/rss.xml" htmlUrl="https://blog.sehnsucht.top/"/>
 <outline text="RisingIce" title="RisingIce" type="rss" xmlUrl="https://www.imrising.cn/sitemap.xml" htmlUrl="https://www.imrising.cn/"/>
@@ -1494,4 +1493,7 @@
 <outline text="胡拉图说" title="胡拉图说" type="rss" xmlUrl="https://hulatu.com/index.xml" htmlUrl="https://hulatu.com/"/>
 <outline text="蓝色的海角" title="蓝色的海角" type="rss" xmlUrl="https://likeit.dev/rss.xml" htmlUrl="https://likeit.dev"/>
 <outline text="桌面任务手册（CChello 团队）" title="桌面任务手册（CChello 团队）" type="rss" xmlUrl="https://claudeu.com/feed.xml" htmlUrl="https://claudeu.com/"/>
+<outline text="Qi's Space" title="Qi's Space" type="rss" xmlUrl="https://www.qi-blog.win/rss.xml" htmlUrl="https://qi-blog.win/"/>
+<outline text="胖嘟嘟技术网" title="胖嘟嘟技术网" type="rss" xmlUrl="https://pddpdd.cn/feed/" htmlUrl="https://pddpdd.cn/"/>
+<outline text="观海听涛" title="观海听涛" type="rss" xmlUrl="https://bitsflow.org/feed.xml" htmlUrl="https://bitsflow.org/"/>
 </body></opml>
