@@ -487,7 +487,7 @@
 <outline text="Phuker's Blog" title="Phuker's Blog" type="rss" xmlUrl="https://phuker.github.io/feeds/all.atom.xml" htmlUrl="https://phuker.github.io/"/>
 <outline text="珒陶" title="珒陶" type="rss" xmlUrl="https://blog.chenjt.com/feed.xml" htmlUrl="https://blog.chenjt.com/"/>
 <outline text="董珂璠☕" title="董珂璠☕" type="rss" xmlUrl="https://kefan.me/rss.xml" htmlUrl="https://kefan.me/blog"/>
-<outline text="述尔 - 一个产品经理的碎碎念" title="述尔 - 一个产品经理的碎碎念" type="rss" xmlUrl="https://amore.ink/feed/" htmlUrl="https://amore.ink"/>
+<outline text="述尔 - 一个产品经理的碎碎念" title="述尔 - 一个产品经理的碎碎念" type="rss" xmlUrl="https://are.ink/feed.xml" htmlUrl="https://are.ink/"/>
 <outline text="芍芋之家" title="芍芋之家" type="rss" xmlUrl="https://shoyu.top/feed" htmlUrl="https://shoyu.top"/>
 <outline text="任峻宏的小站" title="任峻宏的小站" type="rss" xmlUrl="https://renny.ren/feed" htmlUrl="https://renny.ren"/>
 <outline text="花束渲染" title="花束渲染" type="rss" xmlUrl="https://bouquetrender.space/feed.xml" htmlUrl="https://bouquetrender.space/"/>
@@ -1517,4 +1517,11 @@
 <outline text="伏枥之间" title="伏枥之间" type="rss" xmlUrl="https://leehenry.top/rss.xml" htmlUrl="https://leehenry.top/"/>
 <outline text="Hsuan's Space" title="Hsuan's Space" type="rss" xmlUrl="https://quarkpixel.github.io/feed/rss.xml" htmlUrl="https://quarkpixel.github.io/"/>
 <outline text="保持思考、等待、斋戒" title="保持思考、等待、斋戒" type="rss" xmlUrl="https://blog.polebug.com/atom.xml" htmlUrl="https://blog.polebug.com/"/>
+<outline text="三輪" title="三輪" type="rss" xmlUrl="https://sanlun.bike/feed" htmlUrl="https://sanlun.bike/"/>
+<outline text="此方方有限公司" title="此方方有限公司" type="rss" xmlUrl="https://blog.konata.vip/feed" htmlUrl="https://blog.konata.vip/"/>
+<outline text="天仙子" title="天仙子" type="rss" xmlUrl="https://www.tianxianzi.me/index.xml" htmlUrl="https://www.tianxianzi.me/"/>
+<outline text="大破进击" title="大破进击" type="rss" xmlUrl="https://jesor.me/feed.xml" htmlUrl="https://jesor.me/"/>
+<outline text="霜刀" title="霜刀" type="rss" xmlUrl="https://yukihane.work/feed.xml" htmlUrl="https://yukihane.work/"/>
+<outline text="Practice" title="Practice" type="rss" xmlUrl="https://tobyqin.cn/feed.xml" htmlUrl="https://tobyqin.cn/"/>
+<outline text="Sakurakuguの小窝" title="Sakurakuguの小窝" type="rss" xmlUrl="https://www.sakurakugu.com/rss.xml" htmlUrl="https://www.sakurakugu.com"/>
 </body></opml>
