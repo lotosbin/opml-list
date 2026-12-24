@@ -910,6 +910,7 @@
 <outline text="RBA的技术分享" title="RBA的技术分享" type="rss" xmlUrl="https://www.firfor.cn/rss.xml" htmlUrl="https://firfor.cn"/>
 <outline text="黑川眠也的猫窝" title="黑川眠也的猫窝" type="rss" xmlUrl="https://www.nekow.cn/index.php/feed/" htmlUrl="https://nekow.cn/"/>
 <outline text="LearnData 开源笔记" title="LearnData 开源笔记" type="rss" xmlUrl="https://newzone.top/rss.xml" htmlUrl="https://newzone.top/"/>
+<outline text="九仞之行" title="九仞之行" type="rss" xmlUrl="https://styunlen.cn/feed" htmlUrl="https://styunlen.cn/"/>
 <outline text="Enderfga's blog" title="Enderfga's blog" type="rss" xmlUrl="https://enderfga.cn/atom.xml" htmlUrl="https://enderfga.cn/"/>
 <outline text="szhshp 的第三边境研究所" title="szhshp 的第三边境研究所" type="rss" xmlUrl="https://szhshp.org/sitemap.xml" htmlUrl="https://szhshp.org/"/>
 <outline text="小孙同学" title="小孙同学" type="rss" xmlUrl="https://blog.sunguoqi.com/rss.xml" htmlUrl="https://blog.sunguoqi.com/"/>
@@ -1527,4 +1528,9 @@
 <outline text="古建漫游指南" title="古建漫游指南" type="rss" xmlUrl="https://gujianzhu.wiki/rss.xml" htmlUrl="https://gujianzhu.wiki/"/>
 <outline text="徐结华" title="徐结华" type="rss" xmlUrl="https://xu219.cn/feed/" htmlUrl="https://xu219.cn"/>
 <outline text="Tim Qian" title="Tim Qian" type="rss" xmlUrl="https://timqian.com/feed.xml" htmlUrl="https://timqian.com/"/>
+<outline text="深夜频段 · BY K" title="深夜频段 · BY K" type="rss" xmlUrl="https://shenye.indevs.in/rss.xml" htmlUrl="https://shenye.indevs.in"/>
+<outline text="black8" title="black8" type="rss" xmlUrl="https://0x8.net/index.xml" htmlUrl="https://0x8.net/"/>
+<outline text="楠神的blog" title="楠神的blog" type="rss" xmlUrl="https://blog.83955506.xyz/atom.xml" htmlUrl="https://blog.83955506.xyz"/>
+<outline text="Sheep5" title="Sheep5" type="rss" xmlUrl="https://sheep5.net/feed/" htmlUrl="https://sheep5.net"/>
+<outline text="AI 记事簿" title="AI 记事簿" type="rss" xmlUrl="https://blog.always1ov.com/rss.xml" htmlUrl="https://blog.always1ov.com/"/>
 </body></opml>
